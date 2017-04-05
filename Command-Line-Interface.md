@@ -1,1 +1,1 @@
-Command Line Interface
+[Command Line Interface](https://github.com/wilsson/komet/wiki/Command-Line-Interface)
