@@ -10,5 +10,5 @@ Type: `String`
 
 `alias` Name of the task to use by the CLI.
 ```bash
-komet mi-task
+komet my-task
 ```
