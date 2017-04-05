@@ -31,3 +31,32 @@ Type: `String`
 Type: `Array`
 
 `dedepndsof` Task dependencies, are executed sequentially and at the end the main task is executed
+
+##### Example
+```js
+// task-css.js
+var fs = require('fs');
+var postcss = require('postcss');
+var autoprefixer = require('autoprefixer');
+
+fs.readFile('src/index.css', function(err, css){
+  postcss([autoprefixer])
+    .process(css, { from: 'src/index.css', to: 'public/index.css' })
+    .then(function(result){
+      fs.writeFile('public/index.css', result.css);
+      if(result.map){
+        fs.writeFile('public/index.css.map', result.map);
+      };
+    });
+});
+```
+
+```js
+// kometfile.js
+var komet = require("komet");
+
+komet.task({
+  alias:"css",
+  entry:"./task-css.js"
+});
+```
