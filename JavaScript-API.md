@@ -22,3 +22,5 @@ Type: `String`
 
 ##### options.dedepndsof
 Type: `Array`
+
+`dedepndsof` Task dependencies, are executed sequentially and at the end the main task is executed
