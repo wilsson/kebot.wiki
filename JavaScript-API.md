@@ -12,3 +12,11 @@ Type: `String`
 ```bash
 komet my-task
 ```
+##### options.entry
+Type: `String`
+
+##### options.command
+Type: `String`
+
+##### options.dedepndsof
+Type: `Array`
