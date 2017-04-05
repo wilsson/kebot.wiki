@@ -27,6 +27,8 @@ Type: `String`
 ##### options.command
 Type: `String`
 
+`command` Run a CLI from a locally installed package, just like npm scripts.
+
 ##### options.dedepndsof
 Type: `Array`
 
