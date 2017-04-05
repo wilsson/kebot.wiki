@@ -6,4 +6,6 @@ komet <alias task> [options]
 * `-a` – Execute tasks in sequence
 * `--env <values>` – settings passed to task
 
-### -v, --version
+### Examples
+
+La opcion `--env` crea nuevos valores que están disponibles en `process.env`
