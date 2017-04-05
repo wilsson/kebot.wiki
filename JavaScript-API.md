@@ -15,6 +15,8 @@ komet my-task
 ##### options.entry
 Type: `String`
 
+`alias` The path of your node script.
+
 ##### options.command
 Type: `String`
 
