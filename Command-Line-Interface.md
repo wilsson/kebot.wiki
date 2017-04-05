@@ -6,4 +6,4 @@ komet <alias task> [options]
 * `-a` – Execute tasks in sequence
 * `--env <values>` – settings passed to task
 
-**-v**
+### -v, --version
