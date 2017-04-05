@@ -1,7 +1,14 @@
 komet API
 
 ### komet.task([,options])
+```js
+var komet = require("komet");
 
+komet.task({
+  alias:"css",
+  entry:"./task-css.js"
+});
+```
 #### options
 Type: `Object`
 
