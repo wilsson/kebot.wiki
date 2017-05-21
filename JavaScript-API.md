@@ -27,10 +27,17 @@ Type: `String`
 
 `command` Run a CLI from a locally installed package, just like npm scripts.
 
-##### options.dedepndsof
+##### options.sequential
 Type: `Array`
 
-`dedepndsof` Task dependencies, are executed sequentially and at the end the main task is executed
+`sequential` When you have `option.entry` task dependencies, are executed sequentially and at the end the main task is executed.
+
+When you not have `option.entry` they are only tasks that are executed sequentially.
+
+##### options.parallel
+Type: `Array`
+
+`parallel` Tasks that run in sequence without dependency.
 
 ##### Example
 ```js
@@ -59,4 +66,8 @@ komet.task({
   alias:"css",
   entry:"./task-css.js"
 });
+```
+Execute
+```bash
+komet css
 ```
