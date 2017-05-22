@@ -1,10 +1,10 @@
 komet API
 
-### komet.task([,options])
+### kobol.task([,options])
 ```js
-var komet = require("komet");
+var kobol= require("komet");
 
-komet.task({
+kobol.task({
   alias:"css",
   entry:"./task-css.js"
 });
@@ -59,15 +59,15 @@ fs.readFile('src/index.css', function(err, css){
 ```
 
 ```js
-// kometfile.js
-var komet = require("komet");
+// kobolfile.js
+var kobol= require("kobol");
 
-komet.task({
+kobol.task({
   alias:"css",
   entry:"./task-css.js"
 });
 ```
 Execute
 ```bash
-komet css
+kobolcss
 ```
