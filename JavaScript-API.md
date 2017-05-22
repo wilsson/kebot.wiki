@@ -2,7 +2,7 @@ komet API
 
 ### kobol.task([,options])
 ```js
-var kobol= require("komet");
+var kobol= require("kobol");
 
 kobol.task({
   alias:"css",
