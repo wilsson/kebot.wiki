@@ -14,7 +14,7 @@ kobol.task({
     entry:'./tasks/css.js'
 });
 ```
-
+Prepare your script
 ```js
 // css.js
 var fs = require('fs');
