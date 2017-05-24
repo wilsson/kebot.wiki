@@ -10,7 +10,7 @@ qero <alias task> [options]
 
 La opcion `--env` crea nuevos valores que están disponibles en `process.env`
 ```bash
-komet css --env production
+qero css --env production
 ```
 
 ```js
