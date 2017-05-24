@@ -67,7 +67,7 @@ qero.task({
   entry:"./task-css.js"
 });
 ```
-Execute
+Then run and see the magic
 ```bash
 qero css
 ```
