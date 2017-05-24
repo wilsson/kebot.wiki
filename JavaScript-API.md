@@ -60,7 +60,7 @@ fs.readFile('src/index.css', function(err, css){
 
 ```js
 // qerofile.js
-var qero= require("qero");
+var qero = require("qero");
 
 qero.task({
   alias:"css",
