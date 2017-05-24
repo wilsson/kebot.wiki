@@ -1,5 +1,5 @@
 ```bash
-komet <alias task> [options]
+qero <alias task> [options]
 ```
 
 * `-v`, `--version` – show version number
