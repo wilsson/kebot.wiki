@@ -1,15 +1,15 @@
 You need to install globally kobol
 ```bash
-npm install kobol -g
+npm install qero -g
 ```
 Then at the root of your project you need to install it locally
 ```bash
-npm install kobol --save-dev
+npm install qero --save-dev
 ```
 Create your kobolfile
 ```js
-var kobol = require("kobol");
-kobol.task({
+var qero = require("qero");
+qero.task({
     alias:'css',
     entry:'./tasks/css.js'
 });
@@ -34,5 +34,5 @@ fs.readFile('src/index.css', function(err, css){
 ```
 Then run and see the magic
 ```bash
-kobol css
+qero css
 ```
