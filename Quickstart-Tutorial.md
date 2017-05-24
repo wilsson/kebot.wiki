@@ -6,7 +6,7 @@ Then at the root of your project you need to install it locally
 ```bash
 npm install qero --save-dev
 ```
-Create your kobolfile
+Create your qerofile
 ```js
 var qero = require("qero");
 qero.task({
