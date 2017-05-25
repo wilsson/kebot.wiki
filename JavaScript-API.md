@@ -1,10 +1,10 @@
 komet API
 
-### qero.task([,options])
+### kebot.task([,options])
 ```js
-var qero = require("qero");
+var kebot = require("kebot");
 
-qero.task({
+kebot.task({
   alias:"css",
   entry:"./task-css.js"
 });
@@ -59,15 +59,15 @@ fs.readFile('src/index.css', function(err, css){
 ```
 
 ```js
-// qerofile.js
-var qero = require("qero");
+// kebotfile.js
+var kebot = require("kebot");
 
-qero.task({
+kebot.task({
   alias:"css",
   entry:"./task-css.js"
 });
 ```
 Then run and see the magic
 ```bash
-qero css
+kebot css
 ```
