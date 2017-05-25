@@ -8,7 +8,7 @@ npm install kebot--save-dev
 ```
 Create your kebotfile
 ```js
-var kebot= require("kebot");
+var kebot = require("kebot");
 kebot.task({
     alias:'css',
     entry:'./tasks/css.js'
