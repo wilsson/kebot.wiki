@@ -1,15 +1,15 @@
 You need to install globally kobol
 ```bash
-npm install qero -g
+npm install kebot-g
 ```
 Then at the root of your project you need to install it locally
 ```bash
-npm install qero --save-dev
+npm install kebot--save-dev
 ```
-Create your qerofile
+Create your kebotfile
 ```js
-var qero = require("qero");
-qero.task({
+var kebot= require("kebot");
+kebot.task({
     alias:'css',
     entry:'./tasks/css.js'
 });
@@ -34,5 +34,5 @@ fs.readFile('src/index.css', function(err, css){
 ```
 Then run and see the magic
 ```bash
-qero css
+kebot css
 ```
