@@ -1,6 +1,6 @@
-komet API
+kebot API
 
-### kebot.task([,options])
+### kebot.task(options)
 ```js
 var kebot = require("kebot");
 
@@ -25,7 +25,7 @@ Type: `String`
 ##### options.command
 Type: `String`
 
-`command` Run a CLI from a locally installed package, just like npm scripts.
+`command` Run any installed CLI
 
 ##### options.sequential
 Type: `Array`
@@ -38,6 +38,10 @@ When you not have `option.entry` they are only tasks that are executed sequentia
 Type: `Array`
 
 `parallel` Tasks that run in sequence without dependency.
+
+##### options.local
+type: `Boolean`
+`local` In `true` : Run a CLI from a locally installed package, just like npm scripts when to use command input. Default `false`
 
 ##### Example
 ```js
