@@ -73,5 +73,5 @@ kebot.task({
 ```
 Then run and see the magic
 ```bash
-kebot css
+kb css
 ```
