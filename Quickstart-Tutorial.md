@@ -1,10 +1,10 @@
 You need to install globally kobol
 ```bash
-npm install kebot-g
+npm install kebot -g
 ```
 Then at the root of your project you need to install it locally
 ```bash
-npm install kebot--save-dev
+npm install kebot --save-dev
 ```
 Create your kebotfile
 ```js
