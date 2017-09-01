@@ -1,5 +1,5 @@
 ```bash
-qero <alias task> [options]
+kb <alias task> [options]
 ```
 
 * `-v`, `--version` – show version number
