@@ -34,5 +34,5 @@ fs.readFile('src/index.css', function(err, css){
 ```
 Then run and see the magic
 ```bash
-kebot css
+kb css
 ```
